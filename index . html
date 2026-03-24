@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+  background: black;
+  color: #00ffcc;
+  font-family: monospace;
+  text-align: center;
+  padding: 50px;
+}
+
+#text {
+  border-right: 2px solid #00ffcc;
+  display: inline;
+  white-space: pre-wrap;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>💌 A Message For You 💌</h2>
+<p id="text"></p>
+
+<script>
+let message = `Baccha 💖
+
+First of all thank you soo so much for coming in my life and always being with me and giving all of your support and efforts.
+
+Me tujhe shabdo me nahi bata sakta ki me tujhse kitna pyaar karta hu ❤️
+
+Tu sach me best hai... har situation me mere sath rahi, kabhi akela feel nahi hone diya.
+
+Mujhe nahi yaad ki koi problem aayi ho aur maine tujhe na bataya ho...
+
+Main itna attach ho chuka hu ki ab tere bina jeena mushkil lagta hai.
+
+This letter is not about my love... it's about YOUR efforts 💕
+
+Tune mera birthday itna special banaya, itna care kiya, support diya... thank you so much baccha 🥺
+
+Udaipur ki memories meri life ki best memories hain — sirf teri wajah se ❤️
+
+Kabhi kabhi fights hoti hain... par end me mujhe tu hi chahiye.
+
+Long distance aur badh jayega... but hum roj baat karenge, vc karenge, hassenge... aur kabhi saath nahi chhodenge 🤞
+
+Last me bas itna —
+
+I LOVE YOU SO SO SO SOOOOO MUCH BABY ❤️❤️❤️
+
+Thank you for everything 💖
+`;
+
+let i = 0;
+let speed = 40;
+
+function typeWriter() {
+  if (i < message.length) {
+    document.getElementById("text").innerHTML += message.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}
+
+typeWriter();
+</script>
+
+</body>
+</html>
